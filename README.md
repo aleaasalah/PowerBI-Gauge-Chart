@@ -13,3 +13,6 @@ This project demonstrates how to build a Gauge Chart in Power BI using sample Ex
 
 ## Preview
 The report displays a Gauge Chart that tracks KPI performance against a target.
+## Dashboard Preview
+
+![Dashboard Preview](dashboard.png)
